@@ -138,9 +138,10 @@ plt.barh(
 
 plt.title("Top 10 Important Features")
 
-plt.tight_layout()
+plt.xlabel("Importance")
+plt.ylabel("Feature")
 
-plt.show()
+plt.tight_layout()
 
 plt.savefig(
     "../images/feature_importance.png"
