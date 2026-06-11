@@ -1,0 +1,11 @@
+Logistic Regression
+Accuracy: 87.76%
+Precision: 55%
+Recall: 44%
+F1 Score: 49%
+
+Random Forest
+Accuracy: 87.07%
+Precision: 53%
+Recall: 26%
+F1 Score: 34%

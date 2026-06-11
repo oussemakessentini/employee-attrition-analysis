@@ -1,0 +1,86 @@
+Employee Attrition Analysis & Prediction
+========================================
+
+Dataset Overview
+----------------
+The IBM HR Employee Attrition dataset was analyzed to identify factors that contribute to employee turnover and to build machine learning models capable of predicting attrition.
+
+Key Exploratory Data Analysis Findings
+--------------------------------------
+
+1. Attrition Rate
+The dataset shows that employee attrition represents a relatively small percentage of the workforce, resulting in an imbalanced classification problem.
+
+2. Overtime Impact
+Employees working overtime are significantly more likely to leave the company compared to employees who do not work overtime.
+
+3. Income Patterns
+Monthly income appears to be strongly related to employee attrition. Compensation plays an important role in employee retention.
+
+4. Age Distribution
+Age was identified as an important factor. Different age groups exhibit different attrition patterns.
+
+5. Years at Company
+Employees with fewer years at the company tend to show higher attrition risk compared to long-term employees.
+
+6. Distance From Home
+Commuting distance appears to influence employee turnover and was identified as an important predictive feature.
+
+7. Job Satisfaction
+Lower job satisfaction levels are associated with increased employee attrition.
+
+Machine Learning Results
+------------------------
+
+Model 1: Logistic Regression (Scaled)
+
+Accuracy: 87.76%
+Precision (Attrition): 55%
+Recall (Attrition): 44%
+F1 Score (Attrition): 49%
+
+The Logistic Regression model demonstrated the best overall performance for identifying employees likely to leave the organization.
+
+Model 2: Random Forest
+
+Accuracy: 87.07%
+Precision (Attrition): 53%
+Recall (Attrition): 26%
+F1 Score (Attrition): 34%
+
+Although Random Forest achieved similar overall accuracy, it identified fewer employees who were likely to leave and therefore underperformed Logistic Regression for this business objective.
+
+Model Comparison
+----------------
+
+While both models achieved similar accuracy, Logistic Regression produced substantially better recall for attrition cases and was selected as the preferred model.
+
+Top Predictive Features
+-----------------------
+
+1. MonthlyIncome
+2. OverTime
+3. Age
+4. YearsAtCompany
+5. DailyRate
+6. MonthlyRate
+7. TotalWorkingYears
+8. StockOptionLevel
+9. HourlyRate
+10. DistanceFromHome
+
+Business Recommendations
+------------------------
+
+1. Monitor employee overtime and workload.
+2. Review compensation strategies for employee retention.
+3. Develop retention programs for newer employees.
+4. Improve employee satisfaction through engagement initiatives.
+5. Consider flexible work arrangements for employees with long commutes.
+
+Conclusion
+----------
+
+This project combined exploratory data analysis and machine learning techniques to identify key factors influencing employee attrition.
+The analysis demonstrated that compensation, overtime, experience level, and commuting distance are among the strongest indicators of employee turnover.
+Logistic Regression provided the most effective predictive performance for this dataset and can be used as a baseline model for future attrition prediction systems.
